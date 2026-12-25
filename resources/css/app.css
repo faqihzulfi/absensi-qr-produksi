@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+    font-family: 'Figtree';
+    src: url('/fonts/Figtree-Regular.ttf') format('truetype');
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: 'Figtree';
+    src: url('/fonts/Figtree-Medium.ttf') format('truetype');
+    font-weight: 500;
+}
+
+@font-face {
+    font-family: 'Figtree';
+    src: url('/fonts/Figtree-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+}
+
+body {
+    font-family: 'Figtree', sans-serif;
+}
